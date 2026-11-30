@@ -129,7 +129,7 @@ window.LINGUABONA_I18N = {
     "form.files": "Fordítandó dokumentum(ok) csatolása (több fájl is választható)",
     "form.drop_title": "Húzza ide a fájlokat, vagy kattintson a tallózáshoz",
     "form.drop_sub": "PDF, DOCX, XLSX, PPTX, TXT, JPG, PNG, XLIFF, ZIP (összesen max. 20 MB)",
-    "form.consent": "Elfogadom az <a href='adatkezeles.html'>Adatkezelési tájékoztatót</a> és hozzájárulok adataim valamint a csatolt dokumentumok ajánlatadás céljából történő kezeléséhez. *",
+    "form.consent": "Elfogadom az <a href='adatkezeles.html'>Adatkezelési tájékoztatót</a>, és hozzájárulok adataim, valamint a csatolt dokumentumok ajánlatadás céljából történő kezeléséhez. *",
     "form.submit": "Ajánlatkérés elküldése",
     "form.sending": "Küldés folyamatban...",
     "form.err_required": "Kérem töltse ki a kötelező mezőket (név, érvényes e-mail, üzenet) és fogadja el az adatkezelési tájékoztatót!",
