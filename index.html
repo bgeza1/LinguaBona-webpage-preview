@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinguaBona — Műszaki, jogi és gazdasági szakfordítás | Berczi Géza e.v.</title>
+  <meta name="description" content="Műszaki, jogi és gazdasági szakfordítás magyar, német és angol nyelvpárokban. Járműgépészmérnöki háttér, 1982 óta tartó tapasztalat, közvetlen kapcsolat.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="LinguaBona">
+        <img src="assets/linguabona-logo.png" alt="LinguaBona szakfordítás logó">
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menü megnyitása" aria-expanded="false">☰</button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Fő navigáció">
+        <ul class="nav-links">
+          <li><a href="#szakteruletek" data-i18n="nav.services">Szakterületek</a></li>
+          <li><a href="#rolam" data-i18n="nav.about">Rólam</a></li>
+          <li><a href="#folyamat" data-i18n="nav.process">Folyamat &amp; GYIK</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <a href="ai-forditas.html" class="btn btn-amber btn-sm" data-i18n="nav.ai_btn">AI és szakfordítás</a>
+          <a href="#ajanlat" class="btn btn-primary btn-sm" data-i18n="nav.quote_btn">Ajánlatkérés</a>
+          <div class="lang-switcher" role="group" aria-label="Nyelvválasztó">
+            <button type="button" class="lang-btn active" data-lang="hu">HU</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="de">DE</button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <span class="hero-badge" data-i18n="hero.badge">Mérnöki precizitás • 1982 óta a szakmában</span>
+          <h1 data-i18n="hero.title">Műszaki, jogi és gazdasági szakfordítás – közvetlenül a szakembertől</h1>
+          <p class="hero-lead" data-i18n="hero.lead">Több évtizedes ipari, mérnöki és szakfordítói tapasztalat magyar, német és angol nyelvpárokban. Pontos terminológia, szigorú titoktartás, személyes felelősségvállalás – közvetítők nélkül.</p>
+          <div class="hero-actions">
+            <a href="#ajanlat" class="btn btn-primary btn-lg" data-i18n="hero.cta_quote">Ajánlatkérés / Dokumentum küldése</a>
+            <a href="ai-forditas.html" class="btn btn-outline-light btn-lg" data-i18n="hero.cta_ai">AI vagy szakfordító? →</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <h2 class="hero-panel-title" data-i18n="hero.panel_title">Aktív nyelvpárok</h2>
+          <div class="lang-pair-list">
+            <div class="lang-pair-item">
+              <span data-i18n="hero.pair1_left">Magyar</span>
+              <span class="lang-pair-arrow">⇄</span>
+              <span data-i18n="hero.pair1_right">Német</span>
+            </div>
+            <div class="lang-pair-item">
+              <span data-i18n="hero.pair2_left">Magyar</span>
+              <span class="lang-pair-arrow">⇄</span>
+              <span data-i18n="hero.pair2_right">Angol</span>
+            </div>
+            <div class="lang-pair-item">
+              <span data-i18n="hero.pair3_left">Angol</span>
+              <span class="lang-pair-arrow">⇄</span>
+              <span data-i18n="hero.pair3_right">Német</span>
+            </div>
+          </div>
+          <p class="hero-meta-note" data-i18n="hero.panel_note">Szakfordítás, lektorálás, záradékolt fordítás és kiadványszerkesztés mindkét irányban.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Specializations & Services -->
+    <section class="section" id="szakteruletek">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="services.kicker">Szakterületek és szolgáltatások</span>
+          <h2 data-i18n="services.title">Miben tudok segíteni?</h2>
+          <p data-i18n="services.subtitle">Az egyszerű levelezéstől a komplex gépkönyvekig és szerződésekig – minden megbízásnál a szakmai pontosság és a vállalati adatbiztonság az első.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <div class="card-icon">⚙</div>
+            <h3 data-i18n="services.tech.title">Műszaki szakfordítás</h3>
+            <p data-i18n="services.tech.desc">Általános gépészet, járműtechnika, szerszámgépek, építészet, élelmiszeripar, szabadalmak, kezelési utasítások, gépkönyvek, műszaki katalógusok.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">§</div>
+            <h3 data-i18n="services.legal.title">Jogi szakfordítás</h3>
+            <p data-i18n="services.legal.desc">Társasági jog, büntetőjog, családjog, szerződések, általános szerződési feltételek, igazságügyi műszaki szakértői jelentések.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">∑</div>
+            <h3 data-i18n="services.econ.title">Gazdasági szakfordítás</h3>
+            <p data-i18n="services.econ.desc">Mérleg- és eredménykimutatások, éves jelentések, üzleti beszámolók, gazdasági és szakmai cikkek.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">📄</div>
+            <h3 data-i18n="services.gen.title">Általános dokumentumok</h3>
+            <p data-i18n="services.gen.desc">Bizonyítványok, oklevelek, meghívók, hivatalos és magánlevelezés, önéletrajzok, pályázati anyagok.</p>
+          </article>
+        </div>
+
+        <div class="extra-services-bar">
+          <strong data-i18n="services.extra_label">Kiegészítő szolgáltatások:</strong>
+          <div class="extra-tags">
+            <span class="tag" data-i18n="services.tag1">Nyelvi és szakmai lektorálás</span>
+            <span class="tag" data-i18n="services.tag2">Záradékolt fordítás</span>
+            <span class="tag" data-i18n="services.tag3">Dokumentum-konvertálás</span>
+            <span class="tag" data-i18n="services.tag4">Szövegszerkesztés &amp; tördelés</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prominent AI Callout Banner -->
+    <section class="ai-banner">
+      <div class="container ai-banner-inner">
+        <div>
+          <span class="section-kicker" data-i18n="ai_banner.kicker">Technológia &amp; felelősség</span>
+          <h2 data-i18n="ai_banner.title">Gépi fordítás, AI és a humán szakfordítás szerepe ma</h2>
+          <p data-i18n="ai_banner.desc">Mikor elég egy gépi fordítás, és mikor jelent komoly jogi, műszaki vagy adatvédelmi kockázatot? Összefoglaltam, hogyan egészíti ki egymást a modern technológia és a mérnöki-szakfordítói tudás.</p>
+        </div>
+        <a href="ai-forditas.html" class="btn btn-amber btn-lg" data-i18n="ai_banner.btn">Részletesen: AI vagy humán szakfordítás? →</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-white" id="rolam">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="about.kicker">Bemutatkozás</span>
+          <h2 data-i18n="about.title">Berczi Géza — járműgépészmérnök és szakfordító</h2>
+        </div>
+
+        <div class="about-grid">
+          <aside class="profile-card">
+            <div class="profile-photo-wrap">
+              <img src="assets/profile.jpg" alt="Berczi Géza szakfordító">
+            </div>
+            <h3 class="profile-name">Berczi Géza</h3>
+            <p class="profile-role" data-i18n="about.role">Járműgépészmérnök • Szakfordító (HU / DE / EN)</p>
+            <div class="profile-badges">
+              <span class="profile-badge" data-i18n="about.badge1">Drezdai Műszaki Egyetem</span>
+              <span class="profile-badge" data-i18n="about.badge2">1982 óta</span>
+              <span class="profile-badge" data-i18n="about.badge3">Autóipar &amp; Jog</span>
+            </div>
+          </aside>
+
+          <div class="bio-content">
+            <blockquote data-i18n="about.quote">„Sola lingua bona est lingua mortua” – tartja a szállóige. Az idők viszont változnak, és mi is velük együtt változunk („Tempora mutantur et nos mutamur in illis”). Foglalkozzunk a mai kommunikációban használt élő nyelvekkel!</blockquote>
+
+            <p data-i18n="about.p1">Üdvözlöm a LinguaBona szakfordítás honlapján. Nevem Berczi Géza, és ezen az oldalon szakfordítói szolgáltatásaimra szeretném szíves figyelmét felhívni.</p>
+
+            <p data-i18n="about.p2">Járműgépészmérnökként a volt NDK-ban, a Drezdai Műszaki Egyetemen végeztem, ami megalapozta német tudásomat. Szakmai pályafutásom során mindig az ipari termelés kiszolgálásában vettem ki részem, változatos területeken (konstrukció, beruházások, projektmunka, beszerzés és értékesítés), és állandóan gyakorolhattam, fejleszthettem nyelvtudásomat a nemzetközi kommunikáció színterén. Időközben sikerült az angol nyelvet is elsajátítani.</p>
+
+            <p data-i18n="about.p3">1982-ben indítottuk néhány társammal együtt az egyik legelső magyarországi független fordítóirodát Győrben, amely ma is létezik, és amely számára – több más ilyen fordítóirodával egyetemben – ma is végzek fordítási munkát. Természetesen az idő ezen a területen sem állt meg: az írógépet és a nyomtatott szótárakat felváltotta a számítógép és az online szótárak, enciklopédiák, a különböző fordítástámogató szoftverek, néhány éve pedig a gépi algoritmusokkal és mesterséges intelligenciával támogatott fordítás.</p>
+
+            <p data-i18n="about.p4">Immár több mint 15 éve, hogy a szakfordítást önálló vállalkozás keretében kínálom. Kérem, tekintse át az oldalon, hogy mely területeken lehetek segítségére idegen nyelvű anyagok lefordításával, elkészítésével. A szolgáltatási díjstruktúráról és feltételekről is tájékoztatást talál az oldalon, és természetesen szívesen adok ajánlatot bármely konkrét feladat megoldására.</p>
+
+            <div class="bio-highlight-box">
+              <strong data-i18n="about.ref_title">Referenciák és megbízói kör:</strong>
+              <span data-i18n="about.ref_text">Megbízóim között szerepelnek nemzetközi és hazai autóipari, műszaki és kereskedelmi nagyvállalatok, valamint jelentős nemzetközi és magyar fordítóirodák.</span>
+            </div>
+
+            <p data-i18n="about.closing">„Lingua bona = jó nyelv” – Mindenki számára a legjobb, legkedvesebb nyelv az anyanyelve. De minden további nyelv, amelyen embertársainkkal megértetjük magunkat, szintén jó és gazdagít bennünket. Vegye igénybe segítségemet, legyen Ön is részese ennek a gazdagodásnak! Legyen szép napja!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Step Process & FAQ -->
+    <section class="section section-dark" id="folyamat">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="process.kicker">Munkamenet &amp; Gyakori kérdések</span>
+          <h2 data-i18n="process.title">Hogyan zajlik a megrendelés?</h2>
+          <p data-i18n="process.subtitle">Átlátható, gyors folyamat felesleges körök nélkül – közvetlenül velem egyeztetve.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="process.s1_title">1. Anyag elküldése</h3>
+            <p data-i18n="process.s1_desc">Töltse fel a dokumentumokat az alábbi űrlapon vagy küldje el e-mailben, jelölve a nyelvpárt és a kívánt határidőt.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="process.s2_title">2. Egyedi árajánlat</h3>
+            <p data-i18n="process.s2_desc">Átnézem az anyagot, és rövid időn belül pontos, kötelezettségmentes árajánlatot és vállalási határidőt küldök.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="process.s3_title">3. Szakfordítás &amp; ellenőrzés</h3>
+            <p data-i18n="process.s3_desc">A megrendelés visszaigazolása után elkészítem a szakfordítást, figyelve a terminológiára, formátumra és a szakmai összefüggésekre.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">04</span>
+            <h3 data-i18n="process.s4_title">4. Átadás &amp; számlázás</h3>
+            <p data-i18n="process.s4_desc">A kész anyagot a megbeszélt formátumban (és igény esetén záradékkal) adom át, alanyi adómentes számlával.</p>
+          </div>
+        </div>
+
+        <div class="faq-list" aria-label="Gyakori kérdések">
+          <h3 style="color: #fff; margin: 24px 0 8px;" data-i18n="faq.title">Gyakori kérdések</h3>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" data-i18n="faq.q1">Milyen fájlformátumokat tudok feltölteni ajánlatkéréshez?</button>
+            <div class="faq-answer" data-i18n="faq.a1">Elfogadok Word (DOC/DOCX), Excel (XLS/XLSX), PowerPoint, PDF (szerkeszthető és szkennelt is), TXT, RTF, képfájlokat (JPG/PNG), valamint fordítói és webes formátumokat (XLIFF, XML, HTML) vagy tömörített ZIP csomagot.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" data-i18n="faq.q2">Mi a különbség a záradékolt fordítás és a hiteles (OFFI) fordítás között?</button>
+            <div class="faq-answer" data-i18n="faq.a2">A záradékolt (hivatalos) fordítást egyéni vállalkozó szakfordító készíti és látja el saját tanúsító záradékával (pl. cégek, külföldi munkáltatók, intézmények számára). Magyarországon kizárólagos jogszabályi kötelezettség esetén (pl. bírósági, anyakönyvi eljárás) az állami OFFI Zrt. hiteles fordítása szükséges – ha bizonytalan, ajánlatkérésnél segítek eldönteni.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" data-i18n="faq.q3">Hogyan kezeli a bizalmas vállalati vagy személyes dokumentumokat?</button>
+            <div class="faq-answer" data-i18n="faq.a3">Minden beérkező anyagot szigorúan bizalmasan kezelek, és harmadik félnek nem adok ki. Üzleti vagy szabadalmi iratait nem töltöm fel nyilvános, adatanalízisre használt AI-felületekre; kérésre írásos titoktartási nyilatkozatot (NDA) is aláírok.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" data-i18n="faq.q4">Vállal gépi vagy AI-fordítás utáni utószerkesztést (lektorálást)?</button>
+            <div class="faq-answer" data-i18n="faq.a4">Igen. Ha már rendelkezik gépi vagy AI által készített nyersfordítással, vállalom annak szakmai és nyelvi ellenőrzését, javítását (utószerkesztés / MTPE). Fontos azonban tudni, hogy erősen hibás nyersfordítás javítása néha több idő, mint a teljes újrafordítás – ezt az anyag átnézése után őszintén jelzem.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Structure & Quote Form -->
+    <section class="section" id="ajanlat">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="quote.kicker">Árképzés &amp; Kapcsolat</span>
+          <h2 data-i18n="quote.title">Árképzési struktúra és ajánlatkérés</h2>
+          <p data-i18n="quote.subtitle">Minden munka egyedi, ezért előre rögzített táblázatos árak helyett a konkrét dokumentum alapján adok pontos ajánlatot.</p>
+        </div>
+
+        <div class="quote-grid">
+          <div>
+            <h3 style="margin-top:0;" data-i18n="quote.struct_title">Mitől függ a díjazás?</h3>
+            <div class="pricing-list">
+              <div class="pricing-item">
+                <h4 data-i18n="quote.p1_title">Szakfordítás</h4>
+                <p data-i18n="quote.p1_desc">A forrás- és célnyelv, a szakterület összetettsége, a szöveg terjedelme (karakter-/szószám) és a vállalási határidő alapján.</p>
+              </div>
+              <div class="pricing-item">
+                <h4 data-i18n="quote.p2_title">Záradékolt fordítás</h4>
+                <p data-i18n="quote.p2_desc">A szakfordítás díján felül a tanúsító záradék kiállítását és az okirat formai egyeztetését foglalja magában.</p>
+              </div>
+              <div class="pricing-item">
+                <h4 data-i18n="quote.p3_title">Nyelvi és szakmai lektorálás</h4>
+                <p data-i18n="quote.p3_desc">A meglévő fordítás minőségétől, a szöveg nehézségi fokától és a szükséges javítások mértékétől függően.</p>
+              </div>
+              <div class="pricing-item">
+                <h4 data-i18n="quote.p4_title">Dokumentum-konvertálás</h4>
+                <p data-i18n="quote.p4_desc">Nem szerkeszthető PDF-ek, szkennelt iratok vagy képek szerkeszthető formátummá alakítása az előkészítés során.</p>
+              </div>
+              <div class="pricing-item">
+                <h4 data-i18n="quote.p5_title">Szövegszerkesztés és tördelés</h4>
+                <p data-i18n="quote.p5_desc">Katalógusok, gépkönyvek, ábrák, táblázatok és prospektusok grafikai elrendezésének megtartása vagy újratördelése.</p>
+              </div>
+            </div>
+
+            <div class="trust-box" data-i18n-html="quote.trust">
+              <strong>Titoktartás és adatbiztonság:</strong> Feltöltött dokumentumait kizárólag az árajánlat elkészítéséhez és a megrendelt munkához használom fel, nyilvános AI-rendszerekbe nem kerülnek ki.
+            </div>
+
+            <div class="direct-contact-card">
+              <strong data-i18n="quote.direct_title">Közvetlen elérhetőség</strong>
+              <div><span data-i18n="quote.direct_phone">Telefon:</span> <a href="tel:+36702345189">+36 70 234 5189</a></div>
+              <div><span data-i18n="quote.direct_email">E-mail:</span> <a href="mailto:info@linguabona.hu">info@linguabona.hu</a></div>
+              <div><span data-i18n="quote.direct_addr">Székhely:</span> 9022 Győr, Czuczor Gergely utca 3. 1/1.</div>
+            </div>
+          </div>
+
+          <div class="quote-form-card">
+            <h3 style="margin-top:0; margin-bottom:20px;" data-i18n="form.title">Ajánlatkérés / Dokumentum feltöltése</h3>
+            <form id="quoteForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" data-i18n="form.name">Név / Cégnév *</label>
+                  <input type="text" id="name" name="name" required data-i18n-placeholder="form.name_ph" placeholder="Pl. Kovács János / Minta Kft.">
+                </div>
+                <div class="form-group">
+                  <label for="email" data-i18n="form.email">E-mail cím *</label>
+                  <input type="email" id="email" name="email" required data-i18n-placeholder="form.email_ph" placeholder="nev@ceg.hu">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone" data-i18n="form.phone">Telefonszám (opcionális)</label>
+                  <input type="tel" id="phone" name="phone" data-i18n-placeholder="form.phone_ph" placeholder="+36 ...">
+                </div>
+                <div class="form-group">
+                  <label for="pair" data-i18n="form.pair">Nyelvpár</label>
+                  <select id="pair" name="pair">
+                    <option value="DE->HU" data-i18n="form.pair_de_hu">Német → Magyar</option>
+                    <option value="HU->DE" data-i18n="form.pair_hu_de">Magyar → Német</option>
+                    <option value="EN->HU" data-i18n="form.pair_en_hu">Angol → Magyar</option>
+                    <option value="HU->EN" data-i18n="form.pair_hu_en">Magyar → Angol</option>
+                    <option value="EN<->DE" data-i18n="form.pair_en_de">Angol ⇄ Német</option>
+                    <option value="Other" data-i18n="form.pair_other">Egyéb / Több nyelvpár</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="service" data-i18n="form.service">Szolgáltatás típusa</label>
+                <select id="service" name="service">
+                  <option value="translation" data-i18n="form.srv_trans">Szakfordítás</option>
+                  <option value="endorsed" data-i18n="form.srv_cert">Záradékolt fordítás</option>
+                  <option value="proofreading" data-i18n="form.srv_proof">Lektorálás / AI-utószerkesztés</option>
+                  <option value="dtp" data-i18n="form.srv_dtp">Konvertálás / Szövegszerkesztés, tördelés</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message" data-i18n="form.message">Üzenet, határidő, megjegyzés *</label>
+                <textarea id="message" name="message" rows="4" required data-i18n-placeholder="form.message_ph" placeholder="Kérem írja le röviden a feladatot és a kívánt határidőt..."></textarea>
+              </div>
+
+              <div class="form-group">
+                <label data-i18n="form.files">Fordítandó dokumentum(ok) csatolása (több fájl is választható)</label>
+                <div class="dropzone" id="dropzone" tabindex="0" role="button">
+                  <p data-i18n="form.drop_title">Húzza ide a fájlokat, vagy kattintson a tallózáshoz</p>
+                  <small data-i18n="form.drop_sub">PDF, DOCX, XLSX, PPTX, TXT, JPG, PNG, XLIFF, ZIP (összesen max. 20 MB)</small>
+                </div>
+                <input type="file" id="fileInput" name="files[]" multiple hidden>
+                <ul class="file-list" id="fileList"></ul>
+              </div>
+
+              <label class="checkbox-group">
+                <input type="checkbox" name="consent" required>
+                <span data-i18n-html="form.consent">Elfogadom az <a href="adatkezeles.html">Adatkezelési tájékoztatót</a> és hozzájárulok adataim valamint a csatolt dokumentumok ajánlatadás céljából történő kezeléséhez. *</span>
+              </label>
+
+              <button type="submit" class="btn btn-primary btn-lg" id="submitBtn" style="width:100%;" data-i18n="form.submit">Ajánlatkérés elküldése</button>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Impresszum -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 class="footer-title" data-i18n="footer.imprint_title">Impresszum</h4>
+          <ul class="footer-list">
+            <li><strong style="color:#fff;" data-i18n="footer.company">Berczi Géza egyéni vállalkozó</strong></li>
+            <li data-i18n="footer.addr">Székhely: 9022 Győr, Czuczor Gergely utca 3. 1/1.</li>
+            <li data-i18n="footer.reg">Nyilvántartási szám: 63141968</li>
+            <li data-i18n="footer.tax">Adószám: 92599392-1-28 (alanyi adómentes)</li>
+            <li data-i18n="footer.stat">Statisztikai számjel: 92599392-7430-231-08</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer.contact_title">Elérhetőségek</h4>
+          <ul class="footer-list">
+            <li><a href="tel:+36702345189">+36 70 234 5189</a></li>
+            <li><a href="mailto:info@linguabona.hu">info@linguabona.hu</a></li>
+            <li><a href="https://linguabona.hu">www.linguabona.hu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer.legal_title">Jogi dokumentumok</h4>
+          <ul class="footer-list">
+            <li><a href="ai-forditas.html" data-i18n="footer.link_ai">AI és humán szakfordítás</a></li>
+            <li><a href="aszf.html" data-i18n="footer.link_terms">Általános Szerződési Feltételek (ÁSZF)</a></li>
+            <li><a href="adatkezeles.html" data-i18n="footer.link_privacy">Adatkezelési szabályzat</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 LinguaBona — Berczi Géza e.v. Minden jog fenntartva.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
