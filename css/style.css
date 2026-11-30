@@ -31,8 +31,9 @@
   --shadow-md: 0 10px 30px -10px rgba(15, 23, 42, 0.14);
   --shadow-glow: 0 0 28px rgba(6, 182, 212, 0.25);
 
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Archivo', 'Manrope', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --container-max: 1180px;
   --header-height: 76px;
@@ -56,6 +57,10 @@ body {
   background-color: var(--bg-light);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
 }
 
 img {
