@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gépi fordítás, AI és humán szakfordítás | LinguaBona</title>
+  <meta name="description" content="Mikor elég a gépi fordítás vagy az AI, és hol nélkülözhetetlen a humán szakfordító? Szakmai útmutató a kockázatokról, felelősségről és adatbiztonságról.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="LinguaBona">
+        <img src="assets/linguabona-logo.png" alt="LinguaBona szakfordítás logó">
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menü megnyitása" aria-expanded="false">☰</button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigáció">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.back_home">← Vissza a főoldalra</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <a href="index.html#ajanlat" class="btn btn-primary btn-sm" data-i18n="nav.quote_btn">Ajánlatkérés</a>
+          <div class="lang-switcher" role="group" aria-label="Nyelvválasztó">
+            <button type="button" class="lang-btn active" data-lang="hu">HU</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="de">DE</button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding: 56px 0;">
+      <div class="container">
+        <span class="hero-badge" data-i18n="ai.badge">Szakmai útmutató • 2026</span>
+        <h1 style="max-width:820px;" data-i18n="ai.title">Gépi fordítás, AI és a humán szakfordítás szerepe ma</h1>
+        <p class="hero-lead" style="max-width:780px; margin-bottom:0;" data-i18n="ai.lead">A mesterséges intelligencia és a neurális gépi fordítás alapjaiban alakította át a nyelvi piacot. De hol válik valódi segítséggé a technológia, és hol okozhat komoly kárt a felügyelet nélküli gépi fordítás?</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 style="margin-top:0; margin-bottom:24px;" data-i18n="ai.sec1_title">Három megközelítés – mikor melyiket érdemes választani?</h2>
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th data-i18n="ai.th_aspect">Szempont</th>
+                <th data-i18n="ai.th_raw">Nyers AI / Gépi fordítás</th>
+                <th data-i18n="ai.th_mtpe">AI + Humán utószerkesztés (MTPE)</th>
+                <th data-i18n="ai.th_human">Humán szakfordítás</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong data-i18n="ai.r1_c1">Mire alkalmas?</strong></td>
+                <td data-i18n="ai.r1_c2">Gyors belső tájékozódásra, alacsony kockázatú jegyzetekre, e-mailek átfutására.</td>
+                <td data-i18n="ai.r1_c3">Nagyobb terjedelmű, ismétlődő műszaki/termékleírásokra szakmai ellenőrzéssel.</td>
+                <td data-i18n="ai.r1_c4">Gépkönyvek, szerződések, szabadalmak, mérlegek, hivatalos és nagy kockázatú anyagok.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="ai.r2_c1">Szakmai pontosság</strong></td>
+                <td data-i18n="ai.r2_c2">Gyakran téveszt szakkifejezéseket, nem látja a gép/folyamat mögötti valós logikát.</td>
+                <td data-i18n="ai.r2_c3">Jó, ha tapasztalt szakfordító javítja a terminológiát és a félreértéseket.</td>
+                <td data-i18n="ai.r2_c4">Maximális: mérnöki/jogi értő olvasás, egységes szókincs és kontextus.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="ai.r3_c1">Felelősségvállalás</strong></td>
+                <td data-i18n="ai.r3_c2">Nincs felelősség – az esetleges hiba következménye a felhasználót terheli.</td>
+                <td data-i18n="ai.r3_c3">A szakfordító felelősséget vállal az ellenőrzött és javított szövegért.</td>
+                <td data-i18n="ai.r3_c4">Teljes szakmai felelősségvállalás, igény esetén záradékkal.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="ai.r4_c1">Adatbiztonság</strong></td>
+                <td data-i18n="ai.r4_c2">Ingyenes/nyilvános AI-eszközöknél adatvédelmi kockázat (tanító adatbázis).</td>
+                <td data-i18n="ai.r4_c3">Biztonságos, ellenőrzött környezetben történik.</td>
+                <td data-i18n="ai.r4_c4">Teljes titoktartás (NDA), bizalmas iratai nem kerülnek ki harmadik félhez.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" style="padding-top: 20px;">
+      <div class="container">
+        <h2 style="margin-bottom:28px;" data-i18n="ai.sec2_title">Miért pótolhatatlan ma is a humán szakfordító?</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3 data-i18n="ai.c1_t">1. Mérnöki és jogi kontextusértés</h3>
+            <p data-i18n="ai.c1_p">Az AI statisztikai alapon jósolja a következő szót – nem tudja, hogyan működik egy szerszámgép hidraulikája, vagy milyen joghatása van egy szerződéses kötbérklauzulának. Egy járműgépészmérnök-szakfordító érti is a szöveg mögötti műszaki tartalmat.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="ai.c2_t">2. Termékfelelősség és biztonság</h3>
+            <p data-i18n="ai.c2_p">Egy kezelési utasításban vagy biztonsági előírásban félrefordított tiltás vagy számadat balesethez, garanciális vitához vagy hatósági bírsághoz vezethet. Nagy tétnél a nyers gépi fordítás hamis biztonságérzetet ad.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="ai.c3_t">3. Adatvédelem és üzleti titok</h3>
+            <p data-i18n="ai.c3_p">Szabadalmakat, konstrukciós rajzokat, árajánlatokat vagy munkaügyi szerződéseket felelőtlenség nyilvános AI-felületekre feltölteni. Nálam dokumentumai zárt, biztonságos munkakörnyezetben maradnak.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="ai.c4_t">4. Szakmai lektorálás / MTPE</h3>
+            <p data-i18n="ai.c4_p">Ha Ön már készített vagy készíttetett gépi nyersfordítást, szívesen vállalom annak szakmai és nyelvi felülvizsgálatát. Így ötvözhető a modern technológia gyorsasága a több évtizedes szakemberi garanciával.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-banner">
+      <div class="container ai-banner-inner">
+        <div>
+          <h2 data-i18n="ai.cta_title">Bizonytalan, melyik megoldás illik a dokumentumához?</h2>
+          <p data-i18n="ai.cta_desc">Küldje el az anyagot ajánlatkérésre – őszintén megmondom, hogy teljes szakfordítást vagy utószerkesztést javaslok-e hozzá.</p>
+        </div>
+        <a href="index.html#ajanlat" class="btn btn-amber btn-lg" data-i18n="ai.cta_btn">Tovább az ajánlatkéréshez →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span data-i18n="footer.rights">© 2026 LinguaBona — Berczi Géza e.v. Minden jog fenntartva.</span>
+        <div style="display:flex; gap:16px;">
+          <a href="aszf.html" data-i18n="footer.link_terms">ÁSZF</a>
+          <a href="adatkezeles.html" data-i18n="footer.link_privacy">Adatkezelési szabályzat</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
